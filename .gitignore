@@ -1,1 +1,16 @@
+.DS_Store
+.idea
+*.log
+tmp/
+
+# nix/flake/direnv stuff
+.direnv/*
+result
+.envrc.local
+.env
+
+# misc
+.dirge
+
+# cargo
 /target
