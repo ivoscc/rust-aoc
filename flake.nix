@@ -33,7 +33,7 @@
     in
     {
       packages.${system}.default = rustPlatform.buildRustPackage {
-        pname = "my-project";
+        pname = "rust-aoc";
         version = "0.1.0";
 
         src = ./.;
