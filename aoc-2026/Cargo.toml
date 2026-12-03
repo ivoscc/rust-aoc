@@ -1,0 +1,8 @@
+[package]
+name = "aoc-2026"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
+# Add crates here when a puzzle needs them, e.g. regex = "1"
